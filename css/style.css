@@ -46,7 +46,7 @@ html, body {
 
 .research-box #research {
     font-family: "futura-pt", sans-serif;
-    font-size: 250pt;
+    font-size: 200pt;
     font-weight: 300;
     color: rgb(0, 0, 0);
     position: absolute;
@@ -66,8 +66,9 @@ html, body {
     font-family: "area-variable", sans-serif;
     font-variation-settings: "slnt" 0, "wdth"1000, "wght" 2000, "INKT" 0;
     letter-spacing:-0.05em;
-    font-size: 360pt;
-    margin-top: -180px;
+    font-size: 300pt;
+    margin-top: -150px;
+    margin-left: -10px;
     color: white;
 }
 
@@ -92,7 +93,7 @@ html, body {
 }
 
 .speakerInfo {
-    left:1100px;
+    left:1000px;
     position: absolute;
     padding: 2.4vw;
     color: white;
@@ -133,7 +134,7 @@ html, body {
 
 .VDF-box1 #vanessa {
     font-family: "futura-pt", sans-serif;
-    font-size: 250pt;
+    font-size: 200pt;
     font-weight: 300;
     color: rgb(255, 153, 69);
     position: absolute;
@@ -152,13 +153,13 @@ html, body {
 .VDF-box2 #dion-fletcher {
     font-family: "area-variable", sans-serif;
     color:rgb(50, 151, 96);
-    font-size: 150pt;
-    letter-spacing:-0.07em;
+    font-size: 130pt;
+    letter-spacing:-0.01em;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 1000, "INKT" 0;
-    margin-top: -30px;
+    margin-top: -10px;
     display:inline-block;
     transform: none;
-    -webkit-transform:scale(1,2.3);
+    -webkit-transform:scale(1,2.4);
 }
 
 .hidden2 {
@@ -190,7 +191,7 @@ html, body {
 
 .KP-box1 #kelsey {
     font-family: "futura-pt", sans-serif;
-    font-size: 250pt;
+    font-size: 200pt;
     font-weight: 300;
     color: rgb(255, 230, 0);
     position: absolute;
@@ -245,7 +246,7 @@ html, body {
 
 .AS-box1 #anna {
     font-family: "futura-pt", sans-serif;
-    font-size: 250pt;
+    font-size: 200pt;
     font-weight: 300;
     color: rgb(255, 0, 179);
     position: absolute;
