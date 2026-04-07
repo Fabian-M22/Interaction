@@ -29,11 +29,11 @@ html, body {
 .small-names {
     position: absolute;
     left: 1000px;
-    top: 150px;
+    top: 370px;
     padding: 2.4vw;
     color: rgb(0, 0, 0);
     font-family: "area-variable", sans-serif;
-    font-size: 20pt;
+    font-size: 15pt;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 100, "INKT" 0;
 }
 
@@ -100,23 +100,24 @@ html, body {
 }
 
 #talkTitle {
-    font-size: 12pt;
+    font-size: 14pt;
     font-family: "area-variable", sans-serif;
-    font-variation-settings: "slnt" 0, "wdth"100, "wght" 400, "INKT" 0;
-    margin-bottom:2px;
+    font-variation-settings: "slnt" 0, "wdth"100, "wght" 600, "INKT" 0;
+    margin-bottom:10px;
 }
 
 #talkText {
     font-family: "area-variable", sans-serif;
     font-size: 9pt;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 100, "INKT" 0;
-    margin-bottom: 5pt;
+    margin-bottom: 20px;
 }
 
 #bioTitle {
     font-family: "area-variable", sans-serif;
-    font-size: 12pt;
+    font-size: 13pt;
     font-variation-settings: "slnt" 0, "wdth"100, "wght" 400, "INKT" 0;
+    margin-bottom: 5px;
 }
 
 #bioText {
