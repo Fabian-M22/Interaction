@@ -155,7 +155,7 @@ html, body {
     font-family: "area-variable", sans-serif;
     color:rgb(50, 151, 96);
     font-size: 130pt;
-    letter-spacing:-0.01em;
+    letter-spacing:-0.02em;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 1000, "INKT" 0;
     margin-top: -10px;
     display:inline-block;
@@ -267,8 +267,8 @@ html, body {
     font-family: "area-variable", sans-serif;
     color:rgb(0, 119, 255);
     font-size: 240pt;
-    letter-spacing:-0.09em;
-    font-variation-settings: "slnt" 0, "wdth"1000, "wght" 1000, "INKT" 0;
+    letter-spacing:-0.04em;
+    font-variation-settings: "slnt" 0, "wdth" 150, "wght" 1000, "INKT" 0;
     margin-top: -93px;
     display:inline-block;
     transform: none;
