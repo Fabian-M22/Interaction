@@ -10,28 +10,28 @@ $(document).on("mousemove", function(event){
     console.log("mousex: " + mouseX)
     console.log("mousey: " + mouseY)
 
-    if (mouseX < 480){
+    if (mouseX < 400){
         $(".hidden1").css("display", "block");
         $(".hidden2").css("display", "none");
         $(".hidden3").css("display", "none");
         $(".landing-page").css("display", "none");
     }
 
-    if (mouseX > 480 && mouseX < 1080){
+    if (mouseX > 400 && mouseX < 800){
         $(".landing-page").css("display", "none");
         $(".hidden1").css("display", "none");
         $(".hidden2").css("display", "block");
         $(".hidden3").css("display", "none");
     }
 
-    if (mouseX > 1080 && mouseX < 1560){
+    if (mouseX > 800 && mouseX < 1200){
         $(".landing-page").css("display", "none");
         $(".hidden1").css("display", "none");
         $(".hidden2").css("display", "none");
         $(".hidden3").css("display", "block");
     }
 
-    if (mouseY < 300 || mouseX > 1560){
+    if (mouseY < 300 || mouseX > 1200){
         $("body").css("background-color", "white");
         $(".landing-page").css("display", "block");
 
@@ -44,7 +44,7 @@ $(document).on("mousemove", function(event){
         $("#Department").css("font-size", "12pt");
     }
 
-    if (mouseY > 629 && mouseY < 700){
+    if (mouseY > 550 && mouseY < 610){
         $("body").css("background-color", "white");
         $(".landing-page").css("display", "block");
 
@@ -56,7 +56,7 @@ $(document).on("mousemove", function(event){
         $("#Location2").css("font-size", "12pt");
         $("#Department").css("font-size", "12pt");
     }
-    if (mouseY > 699 && mouseY < 770){
+    if (mouseY > 609 && mouseY < 670){
         $("body").css("background-color", "white");
         $(".landing-page").css("display", "block");
 
@@ -68,7 +68,7 @@ $(document).on("mousemove", function(event){
         $("#Location2").css("font-size", "12pt");
         $("#Department").css("font-size", "12pt");
     }
-    if (mouseY > 769 && mouseY < 840){
+    if (mouseY > 669 && mouseY < 740){
         $("body").css("background-color", "white");
         $(".landing-page").css("display", "block");
 
@@ -80,7 +80,7 @@ $(document).on("mousemove", function(event){
         $("#Location2").css("font-size", "20pt");
         $("#Department").css("font-size", "12pt");
     }
-    if (mouseY > 839 && mouseY < 1080){
+    if (mouseY > 740 && mouseY < 1080){
         $("body").css("background-color", "white");
         $(".landing-page").css("display", "block");
 

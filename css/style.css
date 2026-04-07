@@ -18,7 +18,7 @@ html, body {
 
 .small-info {
     position: absolute;
-    left: 1400px;
+    left: 1000px;
     padding: 2.4vw;
     color: rgb(0, 0, 0);
     font-family: "area-variable", sans-serif;
@@ -28,8 +28,8 @@ html, body {
 
 .small-names {
     position: absolute;
-    left: 1400px;
-    top: 300px;
+    left: 1000px;
+    top: 150px;
     padding: 2.4vw;
     color: rgb(0, 0, 0);
     font-family: "area-variable", sans-serif;
@@ -80,8 +80,8 @@ html, body {
 }
 
 .hidden1-smallInfo{
-    top:500px;
-    left:1400px;
+    top:0px;
+    left:0px;
     position:absolute;
     color: white;
     font-size: 9pt;
@@ -92,14 +92,14 @@ html, body {
 }
 
 .speakerInfo {
-    left:1400px;
+    left:1100px;
     position: absolute;
     padding: 2.4vw;
     color: white;
 }
 
 #talkTitle {
-    font-size: 14pt;
+    font-size: 12pt;
     font-family: "area-variable", sans-serif;
     font-variation-settings: "slnt" 0, "wdth"100, "wght" 400, "INKT" 0;
     margin-bottom:2px;
@@ -107,20 +107,20 @@ html, body {
 
 #talkText {
     font-family: "area-variable", sans-serif;
-    font-size: 10pt;
+    font-size: 9pt;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 100, "INKT" 0;
     margin-bottom: 5pt;
 }
 
 #bioTitle {
     font-family: "area-variable", sans-serif;
-    font-size: 14pt;
+    font-size: 12pt;
     font-variation-settings: "slnt" 0, "wdth"100, "wght" 400, "INKT" 0;
 }
 
 #bioText {
     font-family: "area-variable", sans-serif;
-    font-size: 10pt;
+    font-size: 9pt;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 100, "INKT" 0;
 }
 
@@ -152,13 +152,13 @@ html, body {
 .VDF-box2 #dion-fletcher {
     font-family: "area-variable", sans-serif;
     color:rgb(50, 151, 96);
-    font-size: 185pt;
+    font-size: 150pt;
     letter-spacing:-0.07em;
     font-variation-settings: "slnt" 0, "wdth"00, "wght" 1000, "INKT" 0;
     margin-top: -30px;
     display:inline-block;
     transform: none;
-    -webkit-transform:scale(1,1.8);
+    -webkit-transform:scale(1,2.3);
 }
 
 .hidden2 {
@@ -170,8 +170,8 @@ html, body {
 }
 
 .hidden2-smallInfo{
-    top:500px;
-    left:1400px;
+    top:0px;
+    left:0px;
     position:absolute;
     color: white;
     font-size: 9pt;
@@ -209,10 +209,10 @@ html, body {
 .KP-box2 #pugh {
     font-family: "area-variable", sans-serif;
     color:rgb(183, 0, 255);
-    font-size: 400pt;
+    font-size: 300pt;
     letter-spacing:-0.07em;
     font-variation-settings: "slnt" 0, "wdth"1000, "wght" 1000, "INKT" 0;
-    margin-top: -190px;
+    margin-top: -140px;
     display:inline-block;
 }
 
@@ -225,8 +225,8 @@ html, body {
 }
 
 .hidden3-smallInfo{
-    top:500px;
-    left:1400px;
+    top:0px;
+    left:0px;
     position:absolute;
     color: white;
     font-size: 9pt;
@@ -264,9 +264,11 @@ html, body {
 .AS-box2 #stielau {
     font-family: "area-variable", sans-serif;
     color:rgb(0, 119, 255);
-    font-size: 310pt;
+    font-size: 240pt;
     letter-spacing:-0.09em;
     font-variation-settings: "slnt" 0, "wdth"1000, "wght" 1000, "INKT" 0;
-    margin-top: -134px;
+    margin-top: -93px;
     display:inline-block;
+    transform: none;
+    -webkit-transform:scale(1,1.2);
 }
